@@ -1,5 +1,5 @@
 # rvfEQP1A-releases
-rvfEQP1A releases - Windows VST3 builds
+rvf EQP1A releases - Windows VST3 builds
 
 ## Support the project
 
